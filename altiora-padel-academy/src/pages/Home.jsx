@@ -36,13 +36,13 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <SmartImage
             src={images.heroCourt}
-            alt="Pista de pádel Altiora"
+            alt="Pista de padel Altiora"
             w={1600}
             h={900}
             dark
             fill
             rounded="rounded-none"
-            label="Pista de pádel · imagen de fondo"
+            label="Pista de padel · imagen de fondo"
             className="h-full w-full"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/40" />
@@ -52,7 +52,7 @@ export default function Home() {
         <div className="mx-auto w-full max-w-7xl px-6 pt-28">
           <div className="max-w-2xl animate-fade-up">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-white/80 backdrop-blur">
-              <span className="h-2 w-2 rounded-full bg-accent" /> Academia de pádel premium
+              <span className="h-2 w-2 rounded-full bg-accent" /> Academia de padel 
             </span>
             <h1 className="mt-6 text-5xl font-black leading-[1.05] tracking-tight text-white sm:text-6xl md:text-7xl">
               Altiora <span className="text-accent">Padel</span>
@@ -62,7 +62,7 @@ export default function Home() {
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/70">
               Eleva tu nivel en pistas de primera con entrenadores profesionales.
               Reserva en segundos, juega cuando quieras y forma parte de la
-              comunidad de pádel más exigente de la ciudad.
+              comunidad de padel más exigente de la ciudad.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <button onClick={() => navigate('/booking')} className="btn-accent text-base">
